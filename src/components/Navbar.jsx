@@ -1,21 +1,31 @@
+import japanFlag from "../assets/Flag_of_Japan.svg";
+import "./Navbar.css";
+
+
 function Navbar() {
     return (
-        <nav className="navbar">
-            <ul>
-                <li>
-                    <a href="/">Home</a>
-                </li>
-                <li>
-                    <a href="/map">Map</a>
-                </li>
-                <li>
-                    <a href="/timeline">Timeline</a>
-                </li>
-                <li>
-                    <a href="/food-menu">Food Menu</a>
-                </li>
-            </ul>
-        </nav>
+        <header>
+            <div className="logo-and-title-container">
+                <img src={japanFlag} alt="Japan Image" className="japan-image" />
+                <h1>Learn about Japan</h1>
+            </div>
+            <nav className="navbar">
+                <ul>
+                    <li>
+                        <a href="/">Home</a>
+                    </li>
+                    <li>
+                        <a href="/cities">Cities</a>
+                    </li>
+                    <li>
+                        <a href="/history">History</a>
+                    </li>
+                    <li>
+                        <a href="/food">Food</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
     );
 }
 

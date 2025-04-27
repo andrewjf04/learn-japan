@@ -11,9 +11,9 @@ function App() {
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/map" element={<MapPage />} />
-        <Route path="/timeline" element={<TimelinePage />} />
-        <Route path="/food-menu" element={<FoodMenuPage />} />
+        <Route path="/cities" element={<MapPage />} />
+        <Route path="/history" element={<TimelinePage />} />
+        <Route path="/food" element={<FoodMenuPage />} />
       </Routes>
     </BrowserRouter>
   );
