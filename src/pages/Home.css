@@ -41,7 +41,7 @@
     width: 100%;
 }
 
-.card.card-row {
+.card {
     display: flex;
     align-items: center;
     width: 100%;
@@ -100,7 +100,7 @@
         text-align: center;
     }
 
-    .card.card-row {
+    .card {
         justify-content: center;
         gap: 0rem;
         align-items: center;

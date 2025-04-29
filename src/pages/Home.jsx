@@ -8,18 +8,17 @@ import "./Home.css";
 function Home() {
     return (
         <main className="homepage">
+
             <section className="welcome">
                 <img src={tokyoTower} alt="Japan" className="tokyo-tower-img" />
                 <div>
                     <h2>Welcome to the Japan Explorer!</h2>
-                    <p>
-                        Discover the major cities, history, and flavors of Japan. Click a section below to start exploring!
-                    </p>
+                    <p>Discover the major cities, history, and flavors of Japan. Click a section below to start exploring!</p>
                 </div>
             </section>
 
             <section className="feature-cards">
-                <Link to="/cities" className="card card-row">
+                <Link to="/cities" className="card">
                     <div className="card-image">
                         <img src={japanCountryImage} alt="Map" />
                     </div>
@@ -29,7 +28,7 @@ function Home() {
                     </div>
                 </Link>
 
-                <Link to="/history" className="card card-row">
+                <Link to="/history" className="card">
                     <div className="card-image">
                         <img src={japanCastle} alt="Timeline" />
                     </div>
@@ -39,7 +38,7 @@ function Home() {
                     </div>
                 </Link>
 
-                <Link to="/food" className="card card-row">
+                <Link to="/food" className="card">
                     <div className="card-image">
                         <img src={japanFood} alt="Food" />
                     </div>
