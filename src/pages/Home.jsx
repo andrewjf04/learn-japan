@@ -13,7 +13,7 @@ function Home() {
                 <div>
                     <h2>Welcome to the Japan Explorer!</h2>
                     <p>
-                        Discover the beauty, history, and flavors of Japan. Click a section below to start exploring!
+                        Discover the major cities, history, and flavors of Japan. Click a section below to start exploring!
                     </p>
                 </div>
             </section>
@@ -25,7 +25,7 @@ function Home() {
                     </div>
                     <div className="card-content">
                         <h3>Map</h3>
-                        <p>Explore Japan's cities and regions interactively.</p>
+                        <p>Explore Japan's major cities interactively.</p>
                     </div>
                 </Link>
 
