@@ -58,7 +58,8 @@ function MapPage() {
                     ))}
                     { /* when a city is selected by pressing the city marker the city-popup will show up */}
                     {selectedCity && (
-                        <div className="city-popup" onClick={() => setSelectedCity(null)}>
+                        /* when the city-popup is open, clicking outside of it will close it */
+                        < div className="city-popup" onClick={() => setSelectedCity(null)}>
                             {/* stop propagation is used to prevent the click event from bubbling up to the parent element */}
                             <div className="city-popup-inner" onClick={e => e.stopPropagation()}>
 
@@ -102,7 +103,7 @@ function MapPage() {
                     )}
                 </div>
             </section>
-        </main>
+        </main >
     );
 }
 
