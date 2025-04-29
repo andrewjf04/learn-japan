@@ -14,7 +14,7 @@ function MapPage() {
 
     useEffect(() => {
         if (selectedCity) {
-            setLoading(true);
+            setLoading(true); // when fetching we want it to show the loading text
             setWeather(null);
             setError(null);
             fetch(
@@ -27,7 +27,7 @@ function MapPage() {
                     return res.json();
                 })
                 .then(data => {
-                    setWeather(data);
+                    setWeather(data); // set the weather, and now its not loading so set loading to false
                     setLoading(false);
                 })
                 .catch(err => {
@@ -45,6 +45,8 @@ function MapPage() {
             <section className="map-section">
                 <div className="map-container">
                     <img src={JapanMapImage} alt="Map of Japan" className="japan-map" />
+                    { /* takes from the cities.js data and maps each city using its properties */}
+                    { /* top and left are properties that place a city marker relative to the map */}
                     {cities.map((city) => (
                         <button
                             key={city.name}
@@ -54,9 +56,10 @@ function MapPage() {
                             title={city.name}
                         />
                     ))}
-
+                    { /* when a city is selected by pressing the city marker the city-popup will show up */}
                     {selectedCity && (
                         <div className="city-popup" onClick={() => setSelectedCity(null)}>
+                            {/* stop propagation is used to prevent the click event from bubbling up to the parent element */}
                             <div className="city-popup-inner" onClick={e => e.stopPropagation()}>
 
                                 <button className="close-btn" onClick={() => setSelectedCity(null)}>Close</button>
@@ -93,6 +96,7 @@ function MapPage() {
                                 <a href={selectedCity.moreInfo} target="_blank" className="more-info-link">
                                     Learn more about {selectedCity.name}
                                 </a>
+                                {/* target="_blank" is used to open the link in a new tab, moreinfo will be a wikipedia page */}
                             </div>
                         </div>
                     )}
