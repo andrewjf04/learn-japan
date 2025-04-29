@@ -4,6 +4,8 @@ import MapPage from "./pages/MapPage";
 import TimelinePage from "./pages/TimelinePage";
 import FoodMenuPage from "./pages/FoodMenuPage";
 import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
+
 
 function App() {
   return (
@@ -15,6 +17,7 @@ function App() {
         <Route path="/history" element={<TimelinePage />} />
         <Route path="/food" element={<FoodMenuPage />} />
       </Routes>
+      <Footer />
     </BrowserRouter>
   );
 }
