@@ -1,0 +1,166 @@
+.map-container {
+    position: relative;
+    width: 100%;
+    max-width: 700px;
+    margin: 2rem auto;
+}
+
+.japan-map {
+    width: 100%;
+    display: block;
+    border-radius: 1rem;
+    box-shadow: 0 2px 18px rgba(80, 80, 120, 0.09);
+}
+
+.map-marker {
+    position: absolute;
+    width: 10px;
+    height: 16px;
+    background: red;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    cursor: pointer;
+    transform: translate(-50%, -50%);
+    transition: box-shadow 0.12s;
+    box-shadow: 0 2px 8px rgba(220, 0, 0, 0.2);
+    z-index: 2;
+}
+
+.map-marker:hover {
+    box-shadow: 0 0 0 6px rgba(220, 0, 0, 0.10);
+}
+
+.city-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(20, 28, 46, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 20;
+}
+
+.city-popup-inner {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.15);
+    width: 90%;
+    max-width: 600px;
+    text-align: left;
+    position: relative;
+    overflow-y: auto;
+    max-height: 90vh;
+    animation: popupFadeIn 0.3s ease-out;
+}
+
+@keyframes popupFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.city-popup-inner h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #283149;
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+.city-popup-inner p,
+.city-popup-inner li {
+    color: #000000;
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.weather-section {
+    background: #f5f7fa;
+    padding: 1rem;
+    margin: 1.2rem 0;
+    border-radius: 1rem;
+    text-align: left;
+}
+
+
+
+.city-popup-inner img {
+    width: 100%;
+    height: auto;
+    border-radius: 1rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.more-info-link {
+    display: inline-block;
+    margin-top: 1rem;
+    text-decoration: none;
+    color: #4976c7;
+    font-weight: bold;
+}
+
+.more-info-link:hover {
+    text-decoration: underline;
+}
+
+.weather-section {
+    background: #f5f7fa;
+    padding: 1rem;
+    margin-top: 0.5rem;
+    border-radius: 1rem;
+}
+
+.weather-section h3 {
+    margin-bottom: 0.5rem;
+}
+
+.close-btn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: transparent;
+    border: none;
+    font-size: 1.5rem;
+    color: #aaa;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    color: #4976c7;
+}
+
+.map-page {
+    padding: 2rem;
+}
+
+.map-page-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+    color: #283149;
+}
+
+.map-page-instructions {
+    text-align: center;
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+
+.map-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
