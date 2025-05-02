@@ -8,7 +8,7 @@ function FoodMenuPage() {
     return (
         <main className="food-menu-page">
             <h1 className="menu-title">Japanese Restaurant Menu</h1>
-            <p className="food-menu-instructions">Click a menu item to learn how its made!</p>
+            <p className="food-menu-instructions">Click a menu item to learn how it's made!</p>
             <div className="menu-section">
                 {/* food items are imported from foods.js */}
                 {foods.map(food => (
@@ -29,13 +29,16 @@ function FoodMenuPage() {
 
             {/* only show the popup if a food item is selected */}
             {selectedFood && (
-
                 <div className="popup-overlay" onClick={() => setSelectedFood(null)}>
-                    {/* when the popup is open, clicking outside of it will close it */}
+                    {/* stop the popup from closing when clicking inside the content box */}
                     <div className="popup-inner" onClick={e => e.stopPropagation()}>
-                        {/* stop propagation is used to prevent the click event from bubbling up to the parent element */}
                         <button className="close-btn" onClick={() => setSelectedFood(null)}>Close</button>
-                        <h2>How to Make {selectedFood.name}</h2>
+                        <h2>How {selectedFood.name} is Made</h2>
+                        <img
+                            src={selectedFood.image}
+                            alt={selectedFood.name}
+                            className="popup-image"
+                        />
                         <p className="how-to-make">{selectedFood.recipe}</p>
                     </div>
                 </div>

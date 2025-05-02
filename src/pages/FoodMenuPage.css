@@ -108,10 +108,15 @@
 }
 
 .how-to-make {
-    margin-top: 1rem;
-    font-size: 1rem;
-    line-height: 1.6;
-    color: #444;
+    margin-top: 1.5rem;
+    padding: 1.25rem;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #2e2e2e;
+    background-color: #f9f9f9;
+    border-left: 5px solid #4976c7;
+    border-radius: 0.5rem;
+    box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.05);
 }
 
 .food-menu-instructions {
@@ -121,4 +126,13 @@
     margin-bottom: 1rem;
     border-bottom: 2px solid #eee;
     padding-bottom: 1rem;
+}
+
+.popup-image {
+    width: 100%;
+    height: auto;
+    margin-top: 1rem;
+    border-radius: 0.75rem;
+    object-fit: cover;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
 }
