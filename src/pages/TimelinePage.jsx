@@ -31,7 +31,7 @@ function TimelinePage() {
                             {/* only if the event is selected, we will show the details */}
                             {selected === index && (
                                 <div className="timeline-details">
-                                    <span className="timeline-short">{event.description}</span>
+                                    <p className="timeline-short">{event.description}</p>
                                     {event.image && (
                                         <img src={event.image} alt={event.title} className="timeline-img" />
                                     )}
