@@ -1,13 +1,13 @@
-import TokyoImage from "../assets/TokyoImage.jpeg";
-import KyotoImage from "../assets/KyotoImage.jpg";
-import OsakaImage from "../assets/OsakaImage.jpg";
-import HiroshimaImage from "../assets/HiroshimaImage.jpg";
-import SapporoImage from "../assets/SapporoImage.jpg";
-import FukuokaImage from "../assets/FukuokaImage.jpg";
-import SendaiImage from "../assets/SendaiImage.jpg";
-import KobeImage from "../assets/KobeImage.jpg";
-import NagoyaImage from "../assets/NagoyaImage.jpg";
-import YokohamaImage from "../assets/YokohamaImage.jpg";
+import TokyoImage from "../assets/map-page-images/TokyoImage.jpeg";
+import KyotoImage from "../assets/map-page-images/KyotoImage.jpg";
+import OsakaImage from "../assets/map-page-images/OsakaImage.jpg";
+import HiroshimaImage from "../assets/map-page-images/HiroshimaImage.jpg";
+import SapporoImage from "../assets/map-page-images/SapporoImage.jpg";
+import FukuokaImage from "../assets/map-page-images/FukuokaImage.jpg";
+import SendaiImage from "../assets/map-page-images/SendaiImage.jpg";
+import KobeImage from "../assets/map-page-images/KobeImage.jpg";
+import NagoyaImage from "../assets/map-page-images/NagoyaImage.jpg";
+import YokohamaImage from "../assets/map-page-images/YokohamaImage.jpg";
 
 export const cities = [
     {

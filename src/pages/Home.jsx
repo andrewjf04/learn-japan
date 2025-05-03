@@ -1,7 +1,7 @@
-import japanCountryImage from "../assets/japanimage.png";
-import tokyoTower from "../assets/tokyotower.jpg";
-import japanCastle from "../assets/japancastle.png";
-import japanFood from "../assets/japanfood.png";
+import japanCountryImage from "../assets/home-nav-images/japanimage.png";
+import tokyoTower from "../assets/home-nav-images/tokyotower.jpg";
+import japanCastle from "../assets/home-nav-images/japancastle.png";
+import japanFood from "../assets/home-nav-images/japanfood.png";
 import { Link } from "react-router";
 import "./Home.css";
 

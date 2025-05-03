@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { cities } from '../data/cities.js';
-import JapanMapImage from '../assets/JapanMapUnlabeled.svg';
+import JapanMapImage from '../assets/map-page-images/JapanMapUnlabeled.svg';
 import './MapPage.css';
 
 const API_KEY = "91e1164b3b5dae56f637a103fcdf23ab";

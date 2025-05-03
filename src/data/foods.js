@@ -1,18 +1,18 @@
-import SushiImage from "../assets/SushiImage.jpg";
-import RamenImage from "../assets/RamenImage.jpg";
-import OkonomiyakiImage from "../assets/OkonomiyakiImage.jpg";
-import TempuraImage from "../assets/TempuraImage.jpg";
-import TakoyakiImage from "../assets/TakoyakiImage.jpg";
-import UdonImage from "../assets/UdonImage.jpg";
-import SobaImage from "../assets/SobaImage.jpg";
-import TonkatsuImage from "../assets/TonkatsuImage.jpg";
-import KaisekiImage from "../assets/KaisekiImage.jpg";
-import UnagiImage from "../assets/UnagiImage.jpg";
-import GyudonImage from "../assets/GyudonImage.jpg";
-import MochiImage from "../assets/MochiImage.jpg";
-import MatchaImage from "../assets/MatchaImage.jpg";
-import NikujagaImage from "../assets/NikujagaImage.jpg";
-import ChawanmushiImage from "../assets/ChawanmushiImage.jpg";
+import SushiImage from "../assets/food-images/SushiImage.jpg";
+import RamenImage from "../assets/food-images/RamenImage.jpg";
+import OkonomiyakiImage from "../assets/food-images/OkonomiyakiImage.jpg";
+import TempuraImage from "../assets/food-images/TempuraImage.jpg";
+import TakoyakiImage from "../assets/food-images/TakoyakiImage.jpg";
+import UdonImage from "../assets/food-images/UdonImage.jpg";
+import SobaImage from "../assets/food-images/SobaImage.jpg";
+import TonkatsuImage from "../assets/food-images/TonkatsuImage.jpg";
+import KaisekiImage from "../assets/food-images/KaisekiImage.jpg";
+import UnagiImage from "../assets/food-images/UnagiImage.jpg";
+import GyudonImage from "../assets/food-images/GyudonImage.jpg";
+import MochiImage from "../assets/food-images/MochiImage.jpg";
+import MatchaImage from "../assets/food-images/MatchaImage.jpg";
+import NikujagaImage from "../assets/food-images/NikujagaImage.jpg";
+import ChawanmushiImage from "../assets/food-images/ChawanmushiImage.jpg";
 
 export const foods = [
     {

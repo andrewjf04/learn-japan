@@ -1,4 +1,4 @@
-import japanFlag from "../assets/Flag_of_Japan.svg";
+import japanFlag from "../assets/home-nav-images/Flag_of_Japan.svg";
 import "./Navbar.css";
 
 
