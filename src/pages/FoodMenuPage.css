@@ -130,9 +130,9 @@
 
 .popup-image {
     width: 100%;
-    height: auto;
-    margin-top: 1rem;
-    border-radius: 0.75rem;
+    max-height: 250px;
     object-fit: cover;
+    border-radius: 0.75rem;
+    margin-top: 1rem;
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
 }
