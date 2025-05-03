@@ -1,4 +1,4 @@
-import React from "react";
+import { Link } from "react-router";
 import "./Footer.css";
 
 function Footer() {
@@ -6,10 +6,10 @@ function Footer() {
         <footer className="footer">
             <div className="footer-content">
                 <div className="footer-links">
-                    <a href="/">Home</a>
-                    <a href="/cities">Cities</a>
-                    <a href="/history">History</a>
-                    <a href="/food">Food</a>
+                    <Link to="/">Home</Link>
+                    <Link to="/cities">Cities</Link>
+                    <Link to="/history">History</Link>
+                    <Link to="/food">Food</Link>
                 </div>
                 <p className="footer-copy">
                     © 2025 All rights reserved.

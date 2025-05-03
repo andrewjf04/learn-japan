@@ -1,6 +1,6 @@
 import japanFlag from "../assets/home-nav-images/Flag_of_Japan.svg";
 import "./Navbar.css";
-
+import { Link } from "react-router";
 
 function Navbar() {
     return (
@@ -12,16 +12,16 @@ function Navbar() {
             <nav className="navbar">
                 <ul>
                     <li>
-                        <a href="/">Home</a>
+                        <Link to="/">Home</Link>
                     </li>
                     <li>
-                        <a href="/cities">Cities</a>
+                        <Link to="/cities">Cities</Link>
                     </li>
                     <li>
-                        <a href="/history">History</a>
+                        <Link to="/history">History</Link>
                     </li>
                     <li>
-                        <a href="/food">Food</a>
+                        <Link to="/food">Food</Link>
                     </li>
                 </ul>
             </nav>
