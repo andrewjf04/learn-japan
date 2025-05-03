@@ -75,14 +75,14 @@ export const foods = [
         name: "Kaiseki",
         image: KaisekiImage,
         description: "Traditional multi-course meal highlighting seasonal ingredients and meticulous preparation.",
-        price: 75.00,
+        price: 75.99,
         recipe: "Kaiseki meals include a sequence of beautifully plated dishes such as sashimi, simmered vegetables, grilled fish, and seasonal desserts, each crafted for flavor balance and aesthetic appeal."
     },
     {
         name: "Unagi",
         image: UnagiImage,
         description: "Grilled freshwater eel glazed with a sweet soy-based sauce.",
-        price: 22.00,
+        price: 22.99,
         recipe: "The eel is filleted, steamed or grilled, and basted with a sweet soy-based tare sauce before being broiled and served over rice as unadon or unajū."
     },
     {
